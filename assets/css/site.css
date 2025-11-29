@@ -1,0 +1,56 @@
+/* Site styles for Geofex Limited */
+:root {
+  --bg: #F5F5DC; /* beige */
+  --accent: #77DD77; /* pastel green */
+  --text: #1f2937; /* gray-800 */
+  --muted: #6b7280;
+}
+
+html,body{
+  height:100%;
+}
+body{
+  background: var(--bg) !important;
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Header */
+#site-header{ background: #ffffff; box-shadow: 0 1px 6px rgba(16,24,40,0.06); }
+#site-header .text-2xl{ color: var(--text); }
+
+/* Nav */
+.nav-menu a{ color: var(--text); text-decoration: none; padding: 0.25rem 0.5rem; }
+.nav-menu a:hover{ color: #0b6b3a; }
+
+#nav-toggle{ background: transparent; border: none; }
+
+/* Mobile: show toggle, hide nav by default */
+@media (max-width: 768px){
+  #nav-toggle{ display: inline-flex; }
+  .nav-menu{ display: none; position: absolute; right: 1rem; top: 72px; background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 8px 24px rgba(15,23,42,0.08); flex-direction: column; width: calc(100% - 2rem); max-width: 320px; }
+  .nav-menu a{ padding: 0.5rem 0; }
+  .nav-menu.open{ display: flex; }
+}
+
+/* Accent elements */
+.btn-accent{ background: var(--accent); color: #0f1720; padding: 0.6rem 1rem; border-radius: 0.5rem; font-weight: 600; display: inline-block; text-align: center; }
+.btn-accent:hover{ filter: brightness(0.95); }
+
+.accent-link{ color: var(--accent); }
+.accent-link:hover{ color: #0f6b3a; }
+
+/* Gallery */
+.gallery-image{ transition: transform .35s ease, box-shadow .25s ease; border-radius: 0.5rem; overflow: hidden; display:block; }
+.gallery-image:hover{ transform: translateY(-6px) scale(1.02); box-shadow: 0 12px 30px rgba(15,23,42,0.12); }
+
+/* Form */
+input:focus, textarea:focus{ outline: 2px solid rgba(119,221,119,0.25); box-shadow: 0 0 0 3px rgba(119,221,119,0.08); }
+
+/* Footer adjustments */
+footer{ color: #374151; }
+
+/* Utility for small screens to ensure readable spacing */
+@media (max-width: 640px){
+  .max-w-7xl{ padding-left: 1rem; padding-right: 1rem; }
+}
